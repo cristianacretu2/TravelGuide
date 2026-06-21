@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE persoane SYSTEM "persoane.dtd">
+<persoane>
+    <persoana id="1">
+        <nume>Popescu</nume>
+        <prenume>Ion</prenume>
+        <varsta>23</varsta>
+        <adresa>
+            <strada>Racovita</strada>
+            <numar>22</numar>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <nivel_engleza>B2</nivel_engleza>
+        <email>ionpopescu@gmail.com</email>
+        <numar_telefon>0723415677</numar_telefon>
+    </persoana>
+    <persoana id="2">
+        <nume>Cretu</nume>
+        <prenume>Cristiana</prenume>
+        <varsta>21</varsta>
+        <adresa>
+            <strada>Stefan</strada>
+            <numar>11</numar>
+            <localitate>Tomesti</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <nivel_engleza>B2</nivel_engleza>
+        <email>cretucristiana@gmail.com</email>
+        <numar_telefon>0755331177</numar_telefon>
+    </persoana>
+    <persoana id="3">
+        <nume>Luca</nume>
+        <prenume>Rares</prenume>
+        <varsta>25</varsta>
+        <adresa>
+            <strada>Lalele</strada>
+            <numar>1</numar>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+        <nivel_engleza>A2</nivel_engleza>
+        <email>lucarares@gmail.com</email>
+        <numar_telefon>0744318905</numar_telefon>
+    </persoana>
+</persoane>

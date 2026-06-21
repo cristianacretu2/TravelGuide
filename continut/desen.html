@@ -1,0 +1,72 @@
+
+
+
+        <section>
+            <h2>Peisaj în Mișcare: O Zi de Călătorie</h2>
+            <p>Observați cum soarele și cerul își schimbă starea sincronizat, ilustrând trecerea timpului.</p>
+
+            <!-- desenul -->
+
+            <svg width="600" height="400" style="border:1px solid #cccccc; background-color: #f9f9f9;">
+                
+                <defs> <!-- definim lucrurile, pe care o sa le utilizam ulterior -->
+
+                    <linearGradient id="gradCer" x1="0%" y1="0%" x2="0%" y2="100%">. 
+                
+                        <stop offset="0%" style="stop-opacity:1">
+                            <animate 
+                                attributeName="stop-color" 
+                                values="rgb(135,206,235); rgb(255,140,0); rgb(135,206,235)" 
+                                dur="10s" 
+                                repeatCount="indefinite" />
+                        </stop>
+                        <stop offset="100%" style="stop-opacity:1">
+                            <animate 
+                                attributeName="stop-color" 
+                                values="rgb(255,255,255); rgb(255,69,0); rgb(255,255,255)" 
+                                dur="10s" 
+                                repeatCount="indefinite" />
+                        </stop>
+                    </linearGradient>
+
+                </defs>
+
+                <rect width="600" height="300" fill="url(#gradCer)" /> <!-- cerul -->
+
+                <circle cx="80" r="40" fill="yellow"> <!-- soarele -->
+                    <animate 
+                        attributeName="cy" 
+                        values="80; 280; 80" 
+                        dur="10s" 
+                        repeatCount="indefinite" />
+                    <animate 
+                        attributeName="opacity" 
+                        values="1; 0.3; 1" 
+                        dur="10s" 
+                        repeatCount="indefinite" />
+                </circle>
+
+                <polygon points="100,300 300,50 500,300" style="fill:grey;stroke:black;stroke-width:1" /> <!-- muntii -->
+                <polygon points="260,100 300,50 340,100 300,85" style="fill:white;" />
+
+                <path d="M 0 400 Q 300 350 600 400 L 600 300 Q 300 250 0 300 Z" fill="#555555" />
+
+                <rect x="450" y="320" width="80" height="50" rx="10" ry="10" style="fill:brown;stroke:black;stroke-width:2" />
+                <line x1="470" y1="320" x2="470" y2="300" style="stroke:black;stroke-width:3" />
+                <line x1="510" y1="320" x2="510" y2="300" style="stroke:black;stroke-width:3" />
+                <line x1="470" y1="300" x2="510" y2="300" style="stroke:black;stroke-width:3" />
+
+                <text x="200" y="380" font-family="Verdana" font-size="20" fill="white">
+                    Călătorește pretutindeni!
+                </text>
+            </svg>
+        </section>
+
+        <section>
+            <h3>Elemente tehnice utilizate în animație:</h3>
+            <ul>
+                <li><strong>Sincronizare:</strong> Toate animațiile (`stop-color` pentru cer și `cy` pentru soare) au aceeași durată (<code>dur="10s"</code>) pentru a funcționa concomitent.</li>
+                <li><strong>Animația Gradientului:</strong> Am introdus tag-urile <code>&lt;animate&gt;</code> direct în interiorul elementelor <code>&lt;stop&gt;</code> ale gradientului, schimbând atributul <code>stop-color</code>.</li>
+                <li><strong>Animația Soarelui:</strong> Soarele se mișcă pe axa Y (<code>cy</code>), coborând spre orizont când cerul devine roșiatic și urcând când cerul redevine albastru. Am adăugat și o animație de opacitate (<code>opacity</code>) pentru a simula pierderea intensității la apus.</li>
+            </ul>
+        </section>

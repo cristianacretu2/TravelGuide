@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<!-- pentru comentarii -->
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Acasă - Travel Guide</title>
+        <link rel="stylesheet" href="css/stil.css">
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+        <script src="js/script.js" defer></script>
+        <script>
+            async function schimbaContinut(resursa, jsFisier, jsFunctie) {
+                const url = resursa + ".html"
+
+                try {
+                    const response = await fetch(url);
+                    if (!response.ok) {
+                        throw new Error(`Response status: ${response.status}`);
+                    }
+
+                    // se incarca html
+                    const result = await response.text();
+                    
+                    // setam continutul in elementul cu id continut 
+                    // dula linia asta adaugam pt lab7 tema 2
+                    document.getElementById("continut").innerHTML = result;
+
+                    if (jsFisier) {
+                        var elementScript = document.createElement('script');
+
+                        elementScript.onload = function () {
+                            console.log("hello");
+                            if (jsFunctie) {
+                                window[jsFunctie]();
+                            }
+                        };
+
+                        elementScript.src = jsFisier;
+                        document.head.appendChild(elementScript);
+                    } else {
+
+                        if (jsFunctie) {
+                            window[jsFunctie]();
+                        }
+                    }
+
+                    if (resursa === 'invat') {
+                        InitPage(); 
+                    }
+
+                } catch(error) {
+                    console.error(error.message);
+                }
+            }
+        </script>
+        <!-- defer practic face un thread nou care face js si separat pe cel principal. inainte js se punea la final -->
+    </head>
+
+
+    <body onload="schimbaContinut('acasa')">
+
+        <header>
+
+            <nav>
+
+                <a onclick="schimbaContinut('acasa')">Acasă</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('despre')">Despre</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('invat')">Învăț</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('destinatii')">Destinații</a> &nbsp;&nbsp;
+               <!-- <a onclick="schimbaContinut('planifica')">Planifică excursia</a> &nbsp;&nbsp; -->
+                <a onclick="schimbaContinut('inregistreaza', 'js/persoane.js')">Înregistrează-te</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('video')">Video</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('desen')">Desen</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('cumparaturi', 'js/cumparaturi.js')">Cumpărături</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('persoane', 'js/persoane.js', 'incarcaPersoane')">Persoane</a> &nbsp;&nbsp;
+                <a onclick="schimbaContinut('verifica', 'js/persoane.js')">Verifică</a>
+
+            </nav>
+
+            <br>
+            <br>
+
+            <h1>Travel Guide</h1>
+            <p>Descoperă destinații, planifică excursii și alege activitățile preferate.</p>
+
+        </header>
+
+
+        <main id="continut">
+
+        
+        </main>
+    </body>
+</html>

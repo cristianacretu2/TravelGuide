@@ -1,0 +1,586 @@
+/* resetare - stergem stilurile implicite  */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+hr {
+    background-color: #9C7FB4;
+    border: none; /* ca sa dispara gri, si facem linia mai groasa */
+    height: 2px;
+}
+
+body {
+    background-color: #F6F8F7;
+    color: #61368D;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column; /* toate elementele verticale */
+    min-height: 100vh; /* pagina ocupa toata pagina */
+}
+
+/* --- pseudo elemente  */
+
+/* decor inaintea titlului */
+header h1::before {
+    content: "🌍 ";
+    font-size: 2rem;
+}
+
+/* stil pt input uri  */
+input::placeholder {
+    color: #9579B2;
+    opacity: 0.6;
+    font-style: italic;
+}
+
+/* header si nav  */
+header {
+    background-color: #61368D;
+    color: #F6F8F7;
+    padding: 3rem 1rem;
+    text-align: center;
+    /* linia de sub travelguide, cea roz subtire */
+    border-bottom: 5px solid #C693C3;
+    /* text shadow pt elementele din nav */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 1px;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+nav {
+    background-color: #9579B2;
+    padding: 1rem;
+    display: flex; 
+    justify-content: center; /* am pus textul in centru si wrap de jos ca in caz de se micsoreaza pagina sa treaca pe linia urm */ 
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky; /* sa ramana mereu sus */
+    top: 0;
+    z-index: 1000;
+    /* css3 */
+    box-shadow: 0 4px 10px rgba(97, 54, 141, 0.2);
+}
+
+nav a {
+    color: #F6F8F7;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 30px;
+    /* css3 tranzitie  */
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+/* pseudo clasa  */
+nav a:hover {
+    background-color: #9C7FB4;
+    /* css3  */
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* layout */
+main {
+    flex: 1; /* ocupa tot spatiul */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    max-width: 1250px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+section {
+    background: #FFFFFF;
+    padding: 2.5rem;
+    margin-bottom: 2.5rem;
+    border-radius: 25px; /* colturile rotunjite */
+    box-shadow: 0 10px 30px rgba(156, 127, 180, 0.1);
+    width: 100%;
+    border: 1px solid #C693C3;
+}
+
+h2 {
+    color: #9579B2;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    border-bottom: 2px dashed #C693C3;
+    display: inline-block;
+}
+
+/* asite, momentan nu avem 
+aside {
+    width: 100%;
+    background-color: #C693C3;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-radius: 20px;
+    color: #F6F8F7;
+}
+
+aside nav {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+aside nav a {
+    border: 2px solid #F6F8F7;
+    background-color: rgba(255, 255, 255, 0.2);
+    margin: 5px;
+} */
+
+/*  table -- despre.html */
+table {
+    width: 100%;
+    border-collapse: collapse; /* eliminam spatiile dintre celule */
+    margin: 20px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+}
+
+th {
+    background-color: #61368D;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #F6F8F7;
+}
+
+/* pseudo clasa nth child -> pt efect tip zebra */
+tr:nth-child(even) {
+    background-color: #F0E6F2;
+}
+
+tr:hover {
+    background-color: #C693C3;
+    color: white;
+    transition: background 0.2s;
+}
+
+/* --- 7. FORMULAR (inregistreaza.html) --- */
+fieldset {
+    border: 2px solid #9C7FB4;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 20px;
+    background-color: #FCFDFF;
+}
+
+legend {
+    color: #61368D;
+    font-weight: bold;
+    padding: 0 20px;
+    font-size: 1.3rem;
+}
+
+label {
+    display: inline-block;
+    width: 180px;
+    color: #9579B2;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+input, select, textarea {
+    border: 1px solid #C693C3;
+    padding: 12px;
+    border-radius: 12px;
+    background-color: #F6F8F7;
+    color: #61368D;
+    margin-bottom: 15px;
+    width: 280px;
+    outline: none;
+    transition: all 0.3s;
+}
+
+/* pseudoclasa focus  */
+input:focus, textarea:focus {
+    border-color: #61368D;
+    box-shadow: 0 0 8px rgba(97, 54, 141, 0.4);
+}
+
+/* buton cu animatie css3  */
+/* efect de umplere */
+button {
+    display: inline-block;
+    padding: .75rem 1.25rem; 
+    border-radius: 10rem;
+    color: #F6F8F7;
+    /*text-transform: uppercase; */
+    font-size: 1rem;
+    letter-spacing: .1rem;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    border: none;
+    cursor: pointer;
+    background: transparent; /* fundalul este gestionat de ::after */
+    
+    /* tranzitie lunga pt text si alte proprietati */
+    transition: all .8s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    /* animatie de pulse  */
+    animation: pulse 3s infinite;
+}
+
+/* fundalul de baza, starea initiala */
+button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #61368D; 
+    border-radius: 10rem;
+    z-index: -2;
+}
+
+/* stratul de umplere, de hover, */
+button::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%; /* incepe de la 0 */
+    height: 100%;
+    background-color: #4A296D; /* culoare putin mai inchisa */
+    border-radius: 10rem;
+    z-index: -1;
+    
+    /* tranzitie pt efectul de umplere */
+    transition: all .8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* efecte hover */
+button:hover {
+    color: #fff;
+    transform: scale(1.1); /* marire mica  */
+}
+
+/* declansare umplere */
+button:hover::before {
+    width: 100%;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+/* imagini */
+
+
+.galerie-imagini-acasa {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.galerie-imagini-acasa img {
+    width: 300px;
+    height: 500px;
+    object-fit: cover;
+    border: 3px solid #C693C3;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.galerie-imagini-acasa img:hover {
+    transform: scale(1.05);
+    border-color: #61368D;
+}
+
+/* pt imaginile din video */
+.galerie-imagini {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.galerie-imagini img {
+    width: 220px;
+    height: 400px;
+    object-fit: cover;
+    border: 3px solid #C693C3;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.galerie-imagini img:hover {
+    transform: scale(1.05);
+    border-color: #61368D;
+}
+
+iframe {
+    border-radius: 20px;
+    border: 4px solid #9579B2;
+    margin-bottom: 20px;
+}
+
+/* --- 10. SCROLLBAR & RESPONSIVE --- */
+::-webkit-scrollbar {
+    width: 12px;
+}
+::-webkit-scrollbar-track {
+    background: #F6F8F7;
+}
+::-webkit-scrollbar-thumb {
+    background: #9579B2;
+    border-radius: 10px;
+    border: 3px solid #F6F8F7;
+}
+
+@media (max-width: 768px) {
+    nav { flex-direction: column; align-items: center; }
+    label { display: block; width: 100%; }
+    input, select, textarea { width: 100% !important; }
+    .galerie-imagini img, .galerie-imagini-acasa img { width: 100%; height: auto; }
+}
+
+
+/* video urile din video.html */
+.video-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+/* stil pt iframe uri cu dimensiuni diferite */
+.video-gallery iframe {
+    flex: 1 1 300px;
+    border-radius: 15px;
+    border: 3px solid #9579B2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* dimensiuni diferite */
+.video-gallery iframe:nth-child(odd) {
+    flex: 2 1 500px; /* impare sunt mai late */
+    height: 400px;
+}
+
+.video-gallery iframe:nth-child(even) {
+    flex: 1 1 300px; /* pare sunt mai înguste */
+    height: 250px;
+}
+
+
+/* pt telefon */
+@media screen and (max-width: 768px) {
+    /* modificam nav */
+    nav {
+        flex-direction: column; /* pun unul sub altul */
+        padding: 0;
+        gap: 0;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+        border-radius: 0; /* scoatem rotunjirea pentru aspect de lista */
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+        padding: 15px 0;
+    }
+
+    header h1 {
+        font-size: 2rem; /* titlu mai mic pe ecrane mici */
+    }
+
+    /* galeriile de imagini devin verticale */
+    .galerie-imagini, .galerie-imagini-acasa {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/* pt imprimanta */
+@media print {
+    /* ascundem elementele inutile la printare */
+    nav, aside, button, iframe, .galerie-imagini {
+        display: none !important;
+    }
+
+    body {
+        background-color: white;
+        color: black;
+        font-size: 12pt;
+    }
+
+    header {
+        background: none !important;
+        color: black !important;
+        border-bottom: 2px solid black;
+        padding: 10px;
+    }
+
+    section {
+        box-shadow: none;
+        border: none;
+        margin: 0;
+        padding: 10px;
+    }
+
+    /* URL ul link urilor langa text pt a fi citite pe foaie */
+    a::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8rem;
+    }
+}
+
+#section1 p {
+    background: #f0e6f2;
+    margin: 10px 0;
+    padding: 10px;
+    border-left: 5px solid #61368D;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* evidentiaza celula cnad user de click pe ea */
+[contenteditable="true"]:focus {
+    outline: 2px solid #61368D;
+    background-color: #fff !important;
+    color: black;
+}
+
+/* ajustari specifice pt controalele tabelului din sectiunea 3 */
+#section3 input[type="number"] {
+    width: 70px; 
+    margin-right: 10px;
+}
+
+#section3 input[type="color"] {
+    width: 50px;
+    padding: 2px;
+    cursor: pointer;
+}
+
+#section3 input[type="button"] {
+    width: auto; /* butoanele sa fie cat textul lor */
+    background-color: #9579B2;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    padding: 10px 15px;
+    transition: background 0.3s;
+}
+
+#section3 input[type="button"]:hover {
+    background-color: #61368D;
+}
+
+
+/*  pentru persoane */
+
+.tabel-persoane {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.tabel-persoane th {
+    background-color: #61368D;
+    color: white;
+    padding: 12px;
+}
+
+.tabel-persoane td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabel-persoane tr:nth-child(even) {
+    background-color: #F0E6F2;
+}
+
+.tabel-persoane tr:hover {
+    background-color: #ddd;
+}
+
+
+
+/* pt imaginile din destinatie */
+
+.imagini-destinatie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.imagini-destinatie img {
+    border-radius: 15px;
+    border: 3px solid #9579B2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+    /* SOLUȚIA: Păstrarea formei */
+    object-fit: cover; 
+    max-width: 100%; /* nu lasa poza să iasa din ecran pe telefon */
+    transition: transform 0.3s ease;
+}
+
+/* stil pentru pozele impare  */
+.imagini-destinatie img:nth-child(odd) {
+    /* flex-grow: 1.5 */
+    /* flex-basis: 400px */
+    flex: 1.5 1 400px; 
+    height: 350px;
+}
+
+/* stil pentru pozele pare  */
+.imagini-destinatie img:nth-child(even) {
+    flex: 1 1 250px;
+    height: 350px;
+}
+
+/* pe telefoane le facem pe toate egale */
+@media (max-width: 600px) {
+    .imagini-destinatie img:nth-child(odd),
+    .imagini-destinatie img:nth-child(even) {
+        flex: 1 1 100%; /* ocupa toata latimea */
+        height: 250px;  /* inaltimea mai mica */
+    }
+}
+
+
+

@@ -1,0 +1,99 @@
+
+        <div class="galerie-imagini-acasa">
+            
+             <img src="imagini/stamp.jpg" alt="Imagine cu stampile" width="300">
+        </div>
+        
+       
+
+
+        <section>
+            <h2>Creare Profil Utilizator</h2>
+            <p>Vă rugăm să completați toate câmpurile de mai jos pentru a vă personaliza experiența pe site.</p>
+
+            <form onsubmit="return false;">
+                <fieldset>
+                    <legend>Informații generale</legend>
+                    
+                    <label for="NumeUtilizator">Nume utilizator:</label>
+                    <input type="text" id="NumeUtilizator" name="NumeUtilizator" required>
+                    <br><br>
+
+                    <label for="Parola">Parolă:</label>
+                    <input type="password" id="Parola" name="Parola" required>
+                    <br><br>
+
+                    <label for="Nume">Nume:</label>
+                    <input type="text" id="Nume" name="Nume">
+                    <br><br>
+
+                    <label for="Prenume">Prenume:</label>
+                    <input type="text" id="Prenume" name="Prenume">
+                    <br><br>
+
+                    <label for="Email">Email:</label>
+                    <input type="email" id="Email" name="Email" required>
+                    <br><br>
+
+                    <label for="Telefon">Telefon:</label>
+                    <input type="tel" id="Telefon" name="Telefon" placeholder="07xx xxx xxx">
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Informații personale</legend>
+
+                    <label for="Sexul">Sexul:</label>
+                    <select id="Sexul" name="Sexul">
+                        <option value="masculin">Masculin</option>
+                        <option value="feminin">Feminin</option>
+                        <option value="nespecificat">Prefer să nu spun</option>
+                    </select>
+                    <br><br>
+
+                    <label for="Mancare">Mâncarea preferată:</label>
+                    <input list="mancari" id="Mancare" name="Mancare" placeholder="Alege sau scrie...">
+                    <datalist id="mancari">
+                        <option value="Pizza">
+                        <option value="Pasta">
+                        <option value="Sushi">
+                        <option value="Tradițională Românească">
+                        <option value="Burger">
+                    </datalist>
+                    <br><br>
+
+                    <label for="Culoare">Culoarea preferată:</label>
+                    <input type="color" id="Culoare" name="Culoare" value="#ff0000">
+                    <br><br>
+
+                    <label for="DataNasterii">Data nașterii:</label>
+                    <input type="date" id="DataNasterii" name="DataNasterii">
+                    <br><br>
+
+                    <label for="OraNasterii">Ora nașterii:</label>
+                    <input type="time" id="OraNasterii" name="OraNasterii">
+                    <br><br>
+
+                    <label for="Varsta">Vârsta:</label>
+                    <input type="range" id="Varsta" name="Varsta" min="1" max="100" value="25">
+                    <br><br>
+
+                    <label for="PaginaPersonala">Adresa paginii personale (URL):</label>
+                    <input type="url" id="PaginaPersonala" name="PaginaPersonala" placeholder="https://siteul-tau.ro">
+                    <br><br>
+
+                    <label for="Descriere">Descriere:</label>
+                    <br>
+                    <textarea id="Descriere" name="Descriere" rows="5" cols="40" placeholder="Spune-ne câteva cuvinte despre tine..."></textarea>
+                </fieldset>
+
+                <br>
+                <!-- <button type="submit" disabled>Înregistrează</button> -->
+
+                <button onclick="inregistreazaUtilizator()">Înregistrează-te</button>
+            </form>
+        </section>
+
+
+        <script src="js/persoane.js"></script>

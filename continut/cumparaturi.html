@@ -1,0 +1,77 @@
+<section>
+
+    <h2>
+        Adăugați ceva în lista de cumpărături:
+    </h2>
+
+    <p>
+        Planificarea unei călătorii implică multe detalii, iar o listă bine organizată este secretul unei vacanțe fără stres. 
+        Folosește secțiunea de mai jos pentru a-ți nota toate produsele esențiale de care ai nevoie; 
+        astfel, te asiguri că nu vei uita nimic important acasă și vei avea totul pregătit pentru următoarea ta aventură, indiferent de destinația aleasă.
+        <br>
+        <strong>Planificarea este cheia unei călătorii reușite!</strong> Folosește acest instrument 
+        pentru a-ți crea lista de cumpărături personalizată, astfel încât să te asiguri că nu uiți 
+        niciun obiect esențial pentru viitoarea ta destinație.
+
+    </p>
+
+    <br>
+
+    <hr>
+
+    <br>
+
+    <p> Introduceți numele produsului și cantitatea dorită:</p>
+
+    <form id="formCumparaturi" onsubmit="return false;">
+        <fieldset>
+
+            <legend> Date cumpărături </legend>
+            
+            <label for="NumeProdus">Nume Produs:</label>
+            <input type="text" id="NumeProdus" name="NumeProdus" required>
+            <br><br>
+
+            <label for="CantitateProdus"> Cantitate Produs:</label>
+            <input type="number" id="CantitateProdus" name="CantitateProdus" required>
+            <br><br>
+
+            <label for="UnitateDeMasura"> Unitatea De Masură:</label>
+            <input type="text" id="UnitateDeMasura" name="Unitate" required>
+            <br><br>
+
+            <button type="submit" id="btnAdauga"> Adaugă produs </button>
+
+        </fieldset>
+    </form>
+
+    <h2>
+        Lista de cumpărături:
+    </h2>
+    <table id="tabelCumparaturi" border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nume</th>
+                <th>Cantitate</th>
+                <th>Unitate</th>
+            </tr>
+        </thead>
+
+        <tbody id="corpTabel"></tbody>
+    </table>
+
+
+    <select id="storage">
+        <option value="local">LocalStorage</option>
+        <option value="indexed">IndexedDB</option>
+    </select>
+
+
+</section>
+
+<script src="js/cumparaturi.js"></script>
+
+
+
+

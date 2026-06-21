@@ -1,0 +1,161 @@
+
+
+     <!-- ce difera in mare la fiecare pagina  div -> cand se vrea css (reguli), iar p are sens semantic -->
+
+            <hr>
+
+            <h2> Despre site </h2>
+
+            <p>
+                <b>Travel Guide</b> nu este doar un simplu portal de informații, ci partenerul tău de încredere în planificarea fiecărei aventuri. 
+                Misiunea noastră este să transformăm procesul adesea stresant de organizare a unei vacanțe într-o experiență plăcută și inspirațională. 
+                Fie că ești un călător de tip <i>backpacker</i> sau cauți luxul de 5 stele, aici vei găsi resursele necesare.
+            </p>
+
+            <p>
+                De la străzile luminate ale Parisului, până la plajele ascunse din Barcelona, 
+                noi documentăm fiecare destinație pentru ca tu să știi exact la ce să te aștepți.
+            </p>
+
+            <br>
+
+
+
+            <div class="galerie-imagini-acasa">
+                <img src="imagini/despre.jpg" alt="timbre" height="400">
+            </div>
+
+            <br>
+            <br>
+
+            <hr>
+
+            <h3> Organizarea Site-ului</h3>
+            <b> <i> Secțiunile </i> </b> principale ale site-ului sunt:
+            <br>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Secțiune</th>
+                        <th>Descriere</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Acasă</td>
+                        <td>Pagina principală de prezentare.</td>
+                    </tr>
+                     <tr>
+                        <td> Despre </td>
+                        <td> Conține informații despre scopul și utilitatea site-ului. </td>
+                    </tr>
+                    <tr>
+                        <td> Destinații </td>
+                        <td> Afișează locuri turistice și informații despre acestea. </td>
+                    </tr>
+                    <tr>
+                        <td> Planifică </td>
+                        <td> Ajută utilizatorul să își organizeze excursia </td>
+                    </tr>
+                    <tr>
+                        <td> Înregistrează </td>
+                        <td> permite crearea unui cont și abonarea la newsletter </td>
+                    </tr>
+                    <tr>
+                        <td> Video </td>
+                        <td> conține videoclipuri despre destinații și experiențe de călătorie </td>
+                    </tr>
+                    <tr>
+                        <td> Desen </td>
+                        <td> prezintă elemente grafice legate de hartă și trasee turistice </td>
+                    </tr>
+                </tbody>
+                
+                
+            </table>
+
+
+            <p>Observație: </p> Site-ul este gândit astfel încât utilizatorul să poată naviga ușor între pagini și să găsească rapid informații utile despre vacanțe și destinații.
+            <br>
+            Fiecare pagină are un rol clar și contribuie la tema generală a site-ului: explorarea și organizarea unei călătorii.
+
+            <!-- terminare prima parte -->
+            <br>
+
+            <hr>
+
+            <h3>Planifică-ți aventura</h3>
+            <p>Ești gata să explorezi lumea? Completează formularul de mai jos pentru a primi o ofertă personalizată și recomandări adaptate stilului tău de călătorie.</p>
+            <br>
+            
+            <form>
+
+                <label for="Nume"> Nume: </label>
+                <input type="text" id="Nume" name="Nume" placeholder="Ex: Popescu"> <!-- daca nu se pune nimic la name datele din formular nu se vor lua -->
+                <br>
+
+                <label for="Prenume"> Prenume: </label>
+                <input type="text" id="Prenume" name="Prenume" placeholder="Ex: Ion">
+                <br>
+
+                <label for="Email"> Email: </label>
+                <input type="email" id="Email" name="Email" placeholder="nume@exemplu.com">
+                <br>
+
+                <label for="Parola"> Parolă cont: </label>
+                <input type="password" id="Parola" name="Parola" placeholder="Minim 8 caractere">
+                <br>
+
+                <label for="DestinatiePreferata"> Destinația de vis: </label>
+
+                <select id="DestinatiePreferata" name="DestinatiePreferata">
+                    <option value="paris"> Paris, Franța </option>
+                    <option value="roma"> Roma, Italia </option>
+                    <option value="barcelona"> Barcelona, Spania </option>
+                </select>
+                <br>
+
+                <label for="Descriere"> Descrie vacanța ideală (activități, buget, perioadă): </label>
+                <br>
+                <textarea id="Descriere" name="Descriere" rows="5" cols="40" placeholder="Povestește-ne ce îți dorești..."></textarea>
+                <br>
+
+                <input type="checkbox" name="acord" id="acord">
+                <label for="acord"> Sunt de acord cu prelucrarea datelor și doresc să primesc ghiduri de călătorie săptămânale. </label>
+                
+                <br>
+                <br>
+                <button type="submit"> Înregistrează-te acum </button>
+            </form>
+
+            <!-- am terminat si a dua parte -->
+             
+            <!-- &lt; < , &gt; > ,   iframe pt site in site -->
+            <br>
+
+            <hr>
+
+            <h3>Ghid rapid pentru călători</h3>
+            <p>Pentru a profita la maximum de următoarea ta excursie, îți recomandăm să parcurgi următoarele etape:</p>
+            
+            <ol type="i">
+                <li>Selectarea unei <b>destinații populare</b> potrivite sezonului.</li>
+                <li>Identificarea principalelor <b>atracții turistice</b> și rezervarea biletelor online.</li>
+                <li>Explorarea unor <b>activități recomandate</b> de localnici.</li>
+                <li>Citirea secțiunii de <b>sfaturi de calatorie</b> (viză, monedă, transport).</li>
+                <li>Sincronizarea listei de <b>obiective salvate</b> cu itinerariul final.</li>
+            </ol>
+
+            <br>
+
+            <p>Pentru informații detaliate despre cea mai buna perioada de a vizita un oras consulta site-ul de mai jos:</p>
+            
+            <iframe src="https://www.thebesttimetovisit.com/" height="500" width="100%" title="Documentație utilă"></iframe>
+          <!---  <br>
+            Pentru a insera un document HTML in altul se poate folosi tag-ul &lt;iframe&gt;.
+            <br>
+            Astfel, exemplul de mai jos insereaza continutul de la adresa 
+            <a href="https://www.wikipedia.org">https://www.wikipedia.org</a>
+            <br>
+            <iframe src="https://www.wikipedia.org" height="200" width="300"></iframe> -->
+

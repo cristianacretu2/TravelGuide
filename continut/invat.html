@@ -1,0 +1,90 @@
+
+            <aside>
+                <nav>
+                    <a href="#section1">Prima Sectiune</a>
+                    <a href="#section2">A Doua Sectiune</a>
+                    <a href="#section3">A Treia Sectiune</a>
+                </nav>
+            </aside>
+
+            <section id="section1">
+                <p id="current_date"></p>
+                <p id="current_url"> </p>
+                <p id="location"> </p>
+                <p id="browser_name"> </p>
+                <p id="browser_version"> </p>
+                <p id="operating_system"> </p>
+
+            </section>
+
+            <section id="section2">
+
+                <h2>Secțiunea 2: Schițează-ți Destinația</h2>
+                <p>Folosește mouse-ul pentru a desena dreptunghiuri pe harta de mai jos. Apasă în două puncte diferite pentru a defini colțurile dreptunghiului.</p>
+    
+                <div style="margin-bottom: 15px;">
+                    <label for="colorStroke">Culoare Contur:</label>
+                    <input type="color" id="colorStroke" value="#61368D">
+        
+                    <label for="colorFill" style="margin-left: 20px;">Culoare Umplere:</label>
+                    <input type="color" id="colorFill" value="#C693C3">
+        
+                    <button onclick="clearCanvas()" style="margin-left: 20px; padding: 5px 15px;">Șterge Desenul</button>
+                </div>
+
+                <canvas id="travelCanvas" width="800" height="400" style="border: 2px solid #9579B2; cursor: crosshair; background-color: #fff; border-radius: 10px;"></canvas>
+
+            </section>
+
+
+
+            <section id="section3">
+                <h2>Secțiunea 3: Planificator Dinamic de Călătorie</h2>
+                <p>Gestionează-ți tabelul de cheltuieli. Introdu poziția, culoarea și textul dorit.</p>
+
+                <div style="margin-bottom: 20px; background: #fdfaff; padding: 15px; border-radius: 10px; border: 1px solid #C693C3;">
+                    <label>Poziție:</label>
+                    <input type="number" id="insertPos" value="0" min="0" style="width: 50px;">
+
+                    <label style="margin-left: 10px;">Text Celulă:</label>
+                    <input type="text" id="cellText" placeholder="Ex: Date noi..." style="padding: 5px;">
+
+                    <label style="margin-left: 10px;">Culoare:</label>
+                    <input type="color" id="tableColor" value="#C693C3">
+                    
+                    <div style="margin-top: 10px;">
+                        <input type="button" value="Inserează Rând" onclick="insereazaRand()" style="padding: 8px; cursor:pointer;">
+                        <input type="button" value="Inserează Coloană" onclick="insereazaColoana()" style="margin-left: 5px; padding: 8px; cursor:pointer;">
+                    </div>
+                </div>
+
+                <table id="tabelTravel" border="1" style="width: 100%; border-collapse: collapse; background: white;">
+                    <thead>
+                        <tr style="background-color: #61368D; color: white;">
+                            <th>Categorie</th>
+                            <th>Destinație</th>
+                            <th>Cost Estimat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cazare</td>
+                            <td>Paris</td>
+                            <td>500 EUR</td>
+                        </tr>
+                        <tr>
+                            <td>Transport</td>
+                            <td>Roma</td>
+                            <td>200 EUR</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+<script src="js/script.js"></script>
+
+
+
+
+
+

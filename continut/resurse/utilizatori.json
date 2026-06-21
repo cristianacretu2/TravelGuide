@@ -1,0 +1,14 @@
+[
+    {
+        "utilizator": "test",
+        "parola": "test"
+    },
+    {
+        "utilizator": "cristiana",
+        "parola": "cristiana"
+    },
+    {
+        "utilizator": "",
+        "parola": ""
+    }
+]
